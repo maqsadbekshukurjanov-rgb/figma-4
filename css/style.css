@@ -1,0 +1,203 @@
+/* Umumiy sozlamalar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    
+}
+
+body {
+    background-color: #fff;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.box_people {
+    color: #01996D;
+    font-size: 28px;
+}
+
+.boxing {
+    display: flex;
+    gap: 25px;
+}
+
+.boxing li a {
+    color: #000;
+    font-weight: 500;
+}
+
+.mini_box {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.sign_in {
+    color: #000;
+}
+
+.btn_one {
+    padding: 12px 28px;
+    border-radius: 8px;
+    border: none;
+    background-color: #01996D;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.img_box {
+    height: 650px;
+    background-image: url('../images/BG.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.img__title h1 {
+    color: #01996D;
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.p_box {
+    color: #4A4A4A;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #01996D;
+    color: white;
+    padding: 18px 35px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* How it works */
+.how_it_works {
+    padding: 80px 8%;
+}
+
+.biger_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+}
+
+.biger_p {
+    font-size: 18px;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.biger_h {
+    color: #01996D;
+    font-size: 40px;
+}
+
+.text {
+    max-width: 500px;
+}
+
+.p {
+    font-size: 16px;
+    color: #4A4A4A;
+    line-height: 1.6;
+}
+
+/* Steps Grid */
+.steps_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.step span {
+    font-size: 60px;
+    color: #01996D;
+    opacity: 0.2;
+    font-weight: bold;
+}
+
+.step h3 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.step img {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Success Story Section */
+.success_story {
+    background-color: #245852;
+    padding: 80px 8%;
+    color: white;
+}
+
+.success_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.story_text h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.story_video img {
+    width: 500px;
+    border-radius: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #245852;
+    padding: 50px 8%;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer_box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer_links {
+    display: flex;
+    gap: 30px;
+}
+
+.footer_links a {
+    color: white;
+}
